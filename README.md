@@ -8,11 +8,11 @@ follow this style just update information thats it
 ---
 
 ### 👨‍💻 About Me
--🎓 I'm a Computer Science Engineering graduate from Malla Reddy University, Hyderabad (2026)
+-🎓 I'm a Computer Science Engineering graduate from **Malla Reddy University, Hyderabad(2026)**  
 -💡 Passionate about building intelligent systems and impactful applications
--🌱 Currently exploring Artificial Intelligence, Machine Learning, AI Ethics, and AI Safety
--🚀 I build projects using MERN Stack, Spring Boot, and Python
--🤖 Interested in Computer Vision, Responsible AI, and emerging technologies
+-🌱 Currently exploring **Artificial Intelligence**, **Machine Learning**, **AI Ethics**, and **AI Safety**
+-🚀 I build projects using **MERN Stack**, **Spring Boot**, and **Python**
+-🤖 Interested in **Computer Vision**, **Responsible AI**, and **emerging technologies**
 -💬 Ask me about Web Development, Python, Java, or OpenCV Projects
 -📫 Reach me at: enagandhulaashishmythreya@gmail.com
 
