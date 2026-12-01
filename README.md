@@ -1,4 +1,3 @@
-follow this style just update information thats it 
 <h1 align="center">Hi there 👋, I'm Ashish Mythreya</h1>
 
 <p align="center">
